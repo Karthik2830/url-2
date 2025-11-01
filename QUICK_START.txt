@@ -1,0 +1,20 @@
+================================================================================
+QUICK START - Copy & Paste These Commands
+================================================================================
+
+# 1. Navigate to project
+cd C:\Users\Nellu\url_project
+
+# 2. Install dependencies
+python.exe -m pip install -r requirements.txt
+
+# 3. Train models (downloads dataset automatically)
+python.exe train_models.py
+
+# 4. Run application
+python.exe -m streamlit run app.py
+
+================================================================================
+That's it! The app will open in your browser.
+================================================================================
+

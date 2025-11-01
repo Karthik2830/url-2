@@ -1,0 +1,28 @@
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Deep Learning
+tensorflow>=2.13.0
+keras>=2.13.0
+
+# Machine Learning
+xgboost>=2.0.0
+
+# Explainable AI
+shap>=0.42.0
+lime>=0.2.0.1
+
+# Web Application
+streamlit>=1.28.0
+
+# Utilities
+tqdm>=4.66.0
+urllib3>=2.0.0
+kagglehub>=0.2.0
+
+# Optional: for better performance
+# numba>=0.57.0
+# scipy>=1.11.0
+

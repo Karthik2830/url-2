@@ -1,0 +1,36 @@
+=== SAFE URLs (Should show SAFE - Low threat probability) ===
+
+https://www.google.com
+https://github.com
+https://stackoverflow.com
+https://www.python.org
+https://www.microsoft.com
+https://www.wikipedia.org
+https://www.youtube.com
+https://www.netflix.com
+https://mail.google.com
+https://drive.google.com
+
+
+=== MALICIOUS URLs (Should show MALICIOUS - High threat probability) ===
+
+http://192.168.1.1/admin
+https://bit.ly/suspicious-link
+http://192.168.0.1/login
+https://tinyurl.com/malicious
+https://verify-paypal.com/login
+https://update-account-bank.com
+http://paypal-secure-verify.com
+https://account-suspended-verify.com
+https://www.paypal.com.paypal-login.com
+http://facebook.com.facebook-verify.com
+
+
+=== EDGE CASES / MIXED SIGNALS ===
+
+https://bit.ly/legitimate-link
+http://192.168.1.1
+https://paypal.com/paypal
+https://example.com/very/long/path/name/that/goes/on/and/on/with/many/slashes
+https://example.com?param1=1&param2=2&param3=3&param4=4&param5=5
+
